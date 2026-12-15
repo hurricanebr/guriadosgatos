@@ -238,7 +238,6 @@ p  { color: var(--color-text-light); }
   object-fit: cover;
   background-color: var(--color-accent);
 }
-/* Versão demo, licença só para uso pessoal: trocar o arquivo pela versão comercial */
 @font-face {
   font-family: "Ice Valley";
   src: url("ice-valley.otf") format("opentype");
