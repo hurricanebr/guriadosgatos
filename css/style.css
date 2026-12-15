@@ -1069,8 +1069,8 @@ p  { color: var(--color-text-light); }
   object-fit: cover;
 }
 .ebook-header__logo-text {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
+  font-family: "Ice Valley", var(--font-heading);
+  font-size: 2rem;
   color: var(--color-primary);
 }
 
