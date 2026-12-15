@@ -571,13 +571,14 @@ p  { color: var(--color-text-light); }
   margin-bottom: 0.25rem;
 }
 .depoimento-card__author {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 0.2rem 0.75rem;
   border-top: 1px solid var(--color-primary-light);
   padding-top: 0.75rem;
 }
-.depoimento-card__author strong { color: var(--color-primary); font-size: 0.95rem; }
+.depoimento-card__author img    { grid-row: span 2; border-radius: 50%; }
+.depoimento-card__author strong { align-self: end; color: var(--color-primary); font-size: 0.95rem; }
 .depoimento-card__author span   { font-size: 0.85rem; color: var(--color-text-light); }
 
 /* ===========================
