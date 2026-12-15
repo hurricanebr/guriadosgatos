@@ -2,9 +2,12 @@
    CUSTOM PROPERTIES
    =========================== */
 :root {
-  --color-primary:       #7B35D8;
-  --color-primary-dark:  #2D1564;
-  --color-accent:        #FFB8C6;
+  --color-primary:       #4646A0;
+  --color-primary-dark:  #2B2B66;
+  --color-accent:        #FAE669;
+  --color-malva:         #B46E91;
+  --color-laranja:       #E18549;
+  --color-azul:          #6EAFE1;
   --color-bg:            #FDFBFF;
   --color-card:          #FFFFFF;
   --color-text:          #2D2D2D;
@@ -12,14 +15,14 @@
   --color-whatsapp:      #25D366;
   --color-whatsapp-dark: #1DA851;
   --color-white:        #FFFFFF;
-  --color-primary-light: #E8D5FF;
-  --color-section-alt:  #2D1564;
+  --color-primary-light: #F0D2D2;
+  --color-section-alt:  #4646A0;
   --font-heading: 'Montserrat', sans-serif;
   --font-body:    'Nunito', sans-serif;
   --radius:    16px;
   --radius-sm: 8px;
-  --shadow:    0 4px 20px rgba(123, 53, 216, 0.08);
-  --shadow-lg: 0 8px 32px rgba(123, 53, 216, 0.15);
+  --shadow:    0 4px 20px rgba(70, 70, 160, 0.08);
+  --shadow-lg: 0 8px 32px rgba(70, 70, 160, 0.15);
   --transition: 0.3s ease;
   --container: 1200px;
 }
@@ -523,6 +526,8 @@ p  { color: var(--color-text-light); }
 .sobre__content h2 { margin-bottom: 1.25rem; color: #fff; }
 .sobre__content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.8; color: rgba(255,255,255,0.85); }
 .sobre__badges { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.sobre__content .btn--outline { border-color: #fff; color: #fff; }
+.sobre__content .btn--outline:hover { background-color: #fff; color: var(--color-primary); }
 .sobre__badges .badge { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
 
 @media (max-width: 767px) {
@@ -565,7 +570,7 @@ p  { color: var(--color-text-light); }
   content: '"';
   font-family: var(--font-heading);
   font-size: 4rem;
-  color: var(--color-accent);
+  color: var(--color-malva);
   line-height: 0.8;
   display: block;
   margin-bottom: 0.25rem;
@@ -820,10 +825,16 @@ p  { color: var(--color-text-light); }
    SVG ICONS
    ============================================================ */
 .card__icon svg {
-  width: 40px;
-  height: 40px;
-  color: var(--color-primary);
+  width: 64px;
+  height: 64px;
+  padding: 14px;
+  border-radius: 50%;
+  background-color: var(--color-azul);
+  color: var(--color-primary-dark);
 }
+.card:nth-child(4n+2) .card__icon svg { background-color: var(--color-laranja); }
+.card:nth-child(4n+3) .card__icon svg { background-color: var(--color-malva); color: #fff; }
+.card:nth-child(4n+4) .card__icon svg { background-color: var(--color-accent); }
 
 .footer__contact-link {
   display: flex;
@@ -861,6 +872,7 @@ p  { color: var(--color-text-light); }
   letter-spacing: 1px;
   font-size: 0.8rem;
 }
+.hero__badge .trust-badge__stars { color: var(--color-primary-dark); }
 
 /* ============================================================
    CURSOR & INTERACTIVE FEEDBACK
@@ -1294,7 +1306,7 @@ p  { color: var(--color-text-light); }
 .trust-strip {
   background-color: var(--color-primary-light);
   padding: 1.25rem 0;
-  border-bottom: 1px solid rgba(123,53,216,0.1);
+  border-bottom: 1px solid rgba(70, 70, 160,0.1);
 }
 .trust-strip__grid {
   display: flex;
@@ -1350,7 +1362,7 @@ p  { color: var(--color-text-light); }
 .servico-card .btn { margin-top: auto; }
 .servico-card--secondary {
   background: var(--color-primary-light);
-  border: 2px solid rgba(123,53,216,0.15);
+  border: 2px solid rgba(70, 70, 160,0.15);
 }
 .servico-card--secondary .servico-card__title { color: var(--color-primary-dark); }
 .servico-card--secondary .servico-card__duration { color: var(--color-primary); font-weight: 600; font-size: 0.875rem; }
@@ -1365,7 +1377,7 @@ p  { color: var(--color-text-light); }
   margin-bottom: 0.25rem;
 }
 .servico-card__precos {
-  background: #FAF6FF;
+  background: #FDF7F7;
   border-radius: 12px;
   padding: 1rem 1.1rem;
   margin-bottom: 1.75rem;
@@ -1452,8 +1464,8 @@ p  { color: var(--color-text-light); }
 /* Hero */
 .guia-hero {
   background:
-    radial-gradient(circle at 85% 30%, rgba(255, 184, 198, 0.18), transparent 45%),
-    radial-gradient(circle at 10% 90%, rgba(123, 53, 216, 0.45), transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(250, 230, 105, 0.18), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(70, 70, 160, 0.45), transparent 50%),
     var(--color-section-alt);
   padding: 7.5rem 0 4rem;
   overflow: hidden;
@@ -1525,12 +1537,12 @@ p  { color: var(--color-text-light); }
   overflow: hidden;
   font-size: 0.975rem;
 }
-.guia__tabela th, .guia__tabela td { padding: 0.95rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid #F0E8FB; }
+.guia__tabela th, .guia__tabela td { padding: 0.95rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid #F7E8E8; }
 .guia__tabela tbody tr:last-child > * { border-bottom: none; }
 .guia__tabela thead th { background: var(--color-primary-dark); color: #fff; font-size: 0.9rem; }
 .guia__tabela thead th.is-destaque { background: var(--color-primary); }
 .guia__tabela tbody th { color: var(--color-primary-dark); font-weight: 700; width: 26%; }
-.guia__tabela td.is-destaque { background: #FAF6FF; }
+.guia__tabela td.is-destaque { background: #FDF7F7; }
 .guia__tabela td::before { font-weight: 800; margin-right: 0.4rem; }
 .guia__tabela td.is-bom::before    { content: "✓"; color: var(--color-whatsapp-dark); }
 .guia__tabela td.is-ruim::before   { content: "✗"; color: #D9486A; }
@@ -1648,7 +1660,7 @@ p  { color: var(--color-text-light); }
   .guia__tabela tbody th { grid-column: 1 / -1; width: 100%; background: var(--color-primary-dark); color: #fff; padding: 0.6rem 1rem; }
   .guia__tabela th, .guia__tabela td { border-bottom: none; }
   .guia__tabela td { display: grid; grid-template-columns: auto 1fr; align-content: start; column-gap: 0.35rem; padding: 0.75rem 0.85rem; font-size: 0.9rem; line-height: 1.45; }
-  .guia__tabela td + td { border-left: 1px solid #F0E8FB; }
+  .guia__tabela td + td { border-left: 1px solid #F7E8E8; }
   .guia__tabela td::after {
     content: attr(data-label);
     grid-row: 1;
