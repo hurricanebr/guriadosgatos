@@ -14,7 +14,7 @@
   --color-white:        #FFFFFF;
   --color-primary-light: #E8D5FF;
   --color-section-alt:  #2D1564;
-  --font-heading: 'Dancing Script', cursive;
+  --font-heading: 'Montserrat', sans-serif;
   --font-body:    'Nunito', sans-serif;
   --radius:    16px;
   --radius-sm: 8px;
@@ -46,14 +46,14 @@ button { cursor: pointer; border: none; background: none; font-family: var(--fon
    =========================== */
 h1 {
   font-family: var(--font-heading);
-  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
   color: var(--color-primary);
   line-height: 1.15;
 }
 h1 span { color: var(--color-primary-dark); }
 h2 {
   font-family: var(--font-heading);
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
   color: var(--color-primary);
   line-height: 1.2;
 }
@@ -1093,7 +1093,7 @@ p  { color: var(--color-text-light); }
 .ebook-hero__badge { margin-bottom: 1rem; }
 .ebook-hero__title {
   font-family: var(--font-heading);
-  font-size: clamp(3rem, 7vw, 5rem);
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
   color: var(--color-primary);
   line-height: 1.1;
   margin-bottom: 1rem;
@@ -1484,7 +1484,7 @@ p  { color: var(--color-text-light); }
 .guia p { color: var(--color-text); font-size: 1.0625rem; line-height: 1.75; margin-bottom: 1rem; text-wrap: pretty; }
 .guia a { color: var(--color-primary); font-weight: 600; }
 .guia a:hover { text-decoration: underline; }
-.guia h2 { font-size: clamp(1.8rem, 4vw, 2.3rem); margin-bottom: 1.25rem; text-wrap: balance; scroll-margin-top: 90px; }
+.guia h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); margin-bottom: 1.25rem; text-wrap: balance; scroll-margin-top: 90px; }
 .guia__secao { margin-top: 4rem; }
 
 .guia__byline { display: flex; align-items: center; gap: 0.875rem; }
