@@ -926,6 +926,10 @@ p  { color: var(--color-text-light); }
 @media (max-width: 1023px) {
   .sobrenos-team__grid { grid-template-columns: 1fr 1fr; max-width: 600px; }
 }
+/* Card sozinho na última linha fica centralizado */
+@media (min-width: 1024px) {
+  .sobrenos-team__card:last-child:nth-child(3n+1) { grid-column: 2; }
+}
 .sobrenos-team__card {
   display: flex;
   flex-direction: column;
